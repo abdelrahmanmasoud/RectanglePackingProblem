@@ -1,0 +1,66 @@
+Test Configuration,Instance,Algorithm,Neighbourhood,Objective,Time,Feasible,Container,Rectangle
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,1,Greedy Area,-,1.0000,0.0730,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,1,Greedy Perimeter,-,1.0000,0.0017,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,1,Local Search Geometry,-,4.0000,0.0064,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,1,Local Search Permutation,-,1.0000,0.0043,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,1,Local Search Intersection,-,1.0000,0.0274,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,2,Greedy Area,-,1.0000,0.0001,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,2,Greedy Perimeter,-,1.0000,0.0000,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,2,Local Search Geometry,-,3.0000,0.0030,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,2,Local Search Permutation,-,1.0000,0.0018,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,2,Local Search Intersection,-,1.0000,0.0017,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,3,Greedy Area,-,1.0000,0.0001,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,3,Greedy Perimeter,-,1.0000,0.0001,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,3,Local Search Geometry,-,4.0000,0.0014,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,3,Local Search Permutation,-,1.0000,0.0023,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,3,Local Search Intersection,-,1.0000,0.0013,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,4,Greedy Area,-,1.0000,0.0001,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,4,Greedy Perimeter,-,1.0000,0.0001,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,4,Local Search Geometry,-,5.0000,0.0012,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,4,Local Search Permutation,-,1.0000,0.0014,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,4,Local Search Intersection,-,1.0000,0.0008,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,5,Greedy Area,-,1.0000,0.0001,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,5,Greedy Perimeter,-,1.0000,0.0000,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,5,Local Search Geometry,-,4.0000,0.0008,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,5,Local Search Permutation,-,1.0000,0.0013,true
+Config: 10 rectangles,Container: 100,width: [10,30],height: [10,30] ,5,Local Search Intersection,-,1.0000,0.0008,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,1,Greedy Area,-,2.0000,0.0014,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,1,Greedy Perimeter,-,3.0000,0.0005,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,1,Local Search Geometry,-,7.0000,0.0040,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,1,Local Search Permutation,-,2.0000,0.0158,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,1,Local Search Intersection,-,2.0000,0.0022,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,2,Greedy Area,-,2.0000,0.0004,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,2,Greedy Perimeter,-,2.0000,0.0001,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,2,Local Search Geometry,-,7.0000,0.0031,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,2,Local Search Permutation,-,2.0000,0.0156,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,2,Local Search Intersection,-,2.0000,0.0012,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,3,Greedy Area,-,3.0000,0.0003,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,3,Greedy Perimeter,-,3.0000,0.0003,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,3,Local Search Geometry,-,6.0000,0.0013,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,3,Local Search Permutation,-,3.0000,0.0071,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,3,Local Search Intersection,-,3.0000,0.0009,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,4,Greedy Area,-,2.0000,0.0002,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,4,Greedy Perimeter,-,3.0000,0.0001,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,4,Local Search Geometry,-,7.0000,0.0013,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,4,Local Search Permutation,-,2.0000,0.0052,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,4,Local Search Intersection,-,3.0000,0.0014,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,5,Greedy Area,-,2.0000,0.0003,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,5,Greedy Perimeter,-,3.0000,0.0001,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,5,Local Search Geometry,-,6.0000,0.0020,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,5,Local Search Permutation,-,2.0000,0.0101,true
+Config: 20 rectangles,Container: 100,width: [10,40],height: [10,40] ,5,Local Search Intersection,-,2.0000,0.0013,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,1,Greedy Area,-,3.0000,0.0019,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,1,Greedy Perimeter,-,3.0000,0.0005,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,1,Local Search Geometry,-,22.0000,0.0047,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,1,Local Search Permutation,-,3.0000,0.0444,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,1,Local Search Intersection,-,3.0000,0.0065,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,2,Greedy Area,-,3.0000,0.0015,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,2,Greedy Perimeter,-,4.0000,0.0005,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,2,Local Search Geometry,-,29.0000,0.0035,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,2,Local Search Permutation,-,3.0000,0.0427,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,2,Local Search Intersection,-,3.0000,0.0038,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,3,Greedy Area,-,3.0000,0.0013,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,3,Greedy Perimeter,-,3.0000,0.0003,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,3,Local Search Geometry,-,19.0000,0.0034,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,3,Local Search Permutation,-,3.0000,0.0356,true
+Config: 50 rectangles,Container: 150,width: [10,50],height: [10,50] ,3,Local Search Intersection,-,3.0000,0.0031,true
